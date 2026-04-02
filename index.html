@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FSD-2 Purple Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oxanium:wght@300;400;500;600;700;800&family=Fira+Code:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="ambient">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+  <div class="grid-overlay"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-gem">&lt;/&gt;</div>
+      <div>
+        <div class="brand-name">FSD-2 Portal</div>
+        <div class="brand-tag">// study.mode = active</div>
+      </div>
+    </div>
+    <nav class="nav-tabs">
+      <a href="index.html" class="nav-tab active">~ Home</a>
+      <a href="unit.html?unit=1" class="nav-tab">Unit 1</a>
+      <a href="unit.html?unit=2" class="nav-tab">Unit 2</a>
+      <a href="unit.html?unit=3" class="nav-tab">Unit 3</a>
+      <a href="unit.html?unit=all" class="nav-tab">All Units</a>
+    </nav>
+  </header>
+
+  <div class="page-wrap">
+    <div class="container" style="max-width:1200px;padding-bottom:6rem;">
+
+      <!-- HERO -->
+      <section class="hero-section">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div class="hero-eyebrow">FSD-2 · SEM-IV · 2026 · LJU</div>
+            <h1 class="hero-h1">
+              <span class="line1">Kill the</span>
+              <span class="line2">Exam.</span>
+            </h1>
+            <div class="hero-cta-group">
+              <a href="unit.html?unit=1" class="btn-neon btn-neon-primary">→ Start Revision</a>
+              <a href="unit.html?unit=all" class="btn-neon btn-neon-outline">⌘ All Questions</a>
+            </div>
+            <div class="stat-row">
+              <div class="stat-pill"><span class="n">118+</span><span class="l">questions</span></div>
+              <div class="stat-pill"><span class="n">3</span><span class="l">units</span></div>
+              <div class="stat-pill"><span class="n">PYQ</span><span class="l">marked</span></div>
+              <div class="stat-pill"><span class="n">MCQ</span><span class="l">+ code</span></div>
+            </div>
+          </div>
+          <div class="col-lg-6 d-none d-lg-block">
+            <div class="terminal">
+              <div class="terminal-bar">
+                <span class="t-dot t-dot-r"></span>
+                <span class="t-dot t-dot-y"></span>
+                <span class="t-dot t-dot-g"></span>
+              </div>
+              <div class="terminal-body">
+                <div class="t-line"><span class="t-key">const</span> <span style="color:#e2e8f0">session</span> = {</div>
+                <div class="t-line">&nbsp;&nbsp;<span class="t-key">student</span>: <span class="t-str">"Dixit Patel"</span>,</div>
+                <div class="t-line">&nbsp;&nbsp;<span class="t-key">semester</span>: <span class="t-num">4</span>,</div>
+                <div class="t-line">&nbsp;&nbsp;<span class="t-key">units</span>: [<span class="t-num">1</span>, <span class="t-num">2</span>, <span class="t-num">3</span>],</div>
+                <div class="t-line">&nbsp;&nbsp;<span class="t-key">questions</span>: <span class="t-num">118</span>,</div>
+                <div class="t-line">};</div>
+                <div class="t-line">&nbsp;</div>
+                <div class="t-line"><span class="t-px">session</span>.<span class="t-key">start</span>() <span class="t-comment">// 💜 let's go</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- UNITS -->
+      <section class="mb-5">
+        <div style="font-family:'Fira Code',monospace;font-size:0.72rem;color:var(--dim);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:1.2rem;">
+          <span style="color:var(--purple)">// </span>select_your_unit
+        </div>
+        <div class="unit-deck">
+          <a href="unit.html?unit=1" class="unit-card-new">
+            <div class="uc-num">Unit 01</div>
+            <div class="uc-title">JSON Fundamentals</div>
+            <div class="uc-desc">Syntax, arrays, objects, parse, stringify, outputs, and object access scripts.</div>
+            <div class="uc-badge"><i class="fas fa-circle" style="font-size:0.5rem;color:var(--green)"></i> 36 questions</div>
+          </a>
+          <a href="unit.html?unit=2" class="unit-card-new">
+            <div class="uc-num">Unit 02</div>
+            <div class="uc-title">Node.js Core</div>
+            <div class="uc-desc">fs, path, events, EventEmitter, callbacks, event loop, file operations.</div>
+            <div class="uc-badge"><i class="fas fa-circle" style="font-size:0.5rem;color:var(--yellow)"></i> 52 questions</div>
+          </a>
+          <a href="unit.html?unit=3" class="unit-card-new">
+            <div class="uc-num">Unit 03</div>
+            <div class="uc-title">HTTP &amp; Servers</div>
+            <div class="uc-desc">HTTP server, routing, URL parsing, query strings, JSON responses, req/res.</div>
+            <div class="uc-badge"><i class="fas fa-circle" style="font-size:0.5rem;color:var(--cyan)"></i> 30 questions</div>
+          </a>
+          <a href="unit.html?unit=all" class="unit-card-new" style="border-color:rgba(139,92,246,0.3);background:rgba(139,92,246,0.05);">
+            <div class="uc-num" style="color:var(--pink)">All Units</div>
+            <div class="uc-title">Full Revision Mode</div>
+            <div class="uc-desc">All 118+ questions in one searchable, filterable, exam-ready view.</div>
+            <div class="uc-badge" style="color:var(--pink);border-color:rgba(232,121,249,0.3);background:rgba(232,121,249,0.08)"><i class="fas fa-bolt" style="font-size:0.6rem"></i> go hard</div>
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-glow"></div>
+    <div class="footer-inner">
+      <div class="footer-copy">© 2026 🌐 <strong>LJ United Networks</strong> 🚀 &nbsp;·&nbsp; Dixit Patel</div>
+      <div class="d-flex align-items-center gap-2">
+        <span class="footer-follow">follow_me →</span>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/dixit.patel_since_2005/?hl=en" target="_blank" class="soc-btn"><i class="fab fa-instagram"></i></a>
+          <a href="https://github.com/create2learn7238" target="_blank" class="soc-btn"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/dixit-patel-7718993a1/" target="_blank" class="soc-btn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://wa.me/919316227238" target="_blank" class="soc-btn"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+

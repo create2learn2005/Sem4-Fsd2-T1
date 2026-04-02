@@ -1,0 +1,1512 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "unit": 1,
+      "question": "In the JSON syntax, data is separated by _____.",
+      "answer": "Commas",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "In JSON, items are separated using commas. Think of commas as traffic police for JSON values \u2014 without them, everything crashes.",
+      "options": [
+        "Semicolons",
+        "Colons",
+        "Commas",
+        "Hyphens"
+      ]
+    },
+    {
+      "id": 2,
+      "unit": 1,
+      "question": "Which of the following is incorrect about JSON?\n1. JSON stands for JavaScript Object Notation\n2. JSON is a lightweight format for storing and transporting data\n3. In JSON Curly braces hold Arrays\n4. JSON is often used when data is sent from a server to a web page\n5. JSON is self-describing and easy to understand",
+      "answer": "3 only",
+      "marks": 1,
+      "previousYear": true,
+      "explanation": "Curly braces {} hold objects, not arrays. Arrays live inside square brackets [].",
+      "options": [
+        "2,3",
+        "3,4",
+        "3 only",
+        "5 only"
+      ]
+    },
+    {
+      "id": 3,
+      "unit": 1,
+      "question": "How do you represent a JSON array of strings?",
+      "answer": "{ \"days\" : [ \"SUN\" , \"MON\" , \"TUE\" , \"WED\" , \"THU\" , \"FRI\" , \"SAT\" ] }",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "A JSON array uses square brackets []. Since 'days' is a property, it goes inside an object using curly braces {}.",
+      "options": [
+        "[ \"days\" : { \"SUN\",\"MON\",\"TUE\",\"WED\",\"THU\",\"FRI\",\"SAT\" } ]",
+        "[ \"days\" : { SUN,MON,TUE,WED,THU,FRI,SAT } ]",
+        "{ \"days\" : { \"SUN\",\"MON\",\"TUE\",\"WED\",\"THU\",\"FRI\",\"SAT\" } }",
+        "{ \"days\" : [ \"SUN\",\"MON\",\"TUE\",\"WED\",\"THU\",\"FRI\",\"SAT\" ] }"
+      ]
+    },
+    {
+      "id": 4,
+      "unit": 1,
+      "question": "Which of the following code will throw an error?\na) JSON.parse(false)\nb) JSON.parse(null)\nc) JSON.parse(undefined)\nd) JSON.parse(\"0\")",
+      "answer": "JSON.parse(undefined);",
+      "marks": 1,
+      "previousYear": true,
+      "explanation": "JSON.parse() expects a valid JSON string. 'undefined' is not valid JSON text, so JavaScript throws a SyntaxError.",
+      "options": [
+        "JSON.parse(false);",
+        "JSON.parse(null);",
+        "JSON.parse(undefined);",
+        "JSON.parse(\"0\");"
+      ]
+    },
+    {
+      "id": 5,
+      "unit": 1,
+      "question": "Which of the following JSON values cannot be one of the following data types?",
+      "answer": "A function",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "JSON supports string, number, object, array, boolean, and null. Functions are not allowed. JSON likes data, not drama.",
+      "options": [
+        "a number",
+        "a string",
+        "a function",
+        "null"
+      ]
+    },
+    {
+      "id": 6,
+      "unit": 1,
+      "question": "JavaScript has a _____ built in function for converting an object into a JSON string.",
+      "answer": "JSON.stringify()",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "Use JSON.stringify() to convert a JavaScript object into a JSON string. It wraps your object nicely for transport.",
+      "options": [
+        "JSON.parse()",
+        "JSON.stringify()",
+        "JSON_Parse()",
+        "JSON_Stringify()"
+      ]
+    },
+    {
+      "id": 7,
+      "unit": 1,
+      "question": "JavaScript has a _____ built in function for converting JSON strings into JavaScript objects.",
+      "answer": "JSON.parse()",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "Use JSON.parse() when you receive JSON text and want to turn it back into a JavaScript object.",
+      "options": [
+        "JSON.parse()",
+        "JSON.stringify()",
+        "JSON_Parse()",
+        "JSON_Stringify()"
+      ]
+    },
+    {
+      "id": 8,
+      "unit": 1,
+      "question": "The extension and MIME type for JSON text is?",
+      "answer": ".json & application/json",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "Files storing JSON use .json extension and web responses use application/json MIME type.",
+      "options": [
+        ".json & application/json",
+        ".js & application/json",
+        ".json & text/js",
+        ".js & text/json"
+      ]
+    },
+    {
+      "id": 9,
+      "unit": 1,
+      "question": "What will be the output?\nvar obj= {\n  \"employee\" : { \"name\" : \"John\", \"age\" : 30, \"city\" : \"New York\" }\n}\nconsole.log(employee)",
+      "answer": "Error",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "The variable is 'obj', not 'employee'. Since employee is not defined separately, JavaScript throws a ReferenceError.",
+      "options": [
+        "{ \"name\":\"John\",\"age\":30,\"city\":\"New York\" }",
+        "\"employee\":{...}",
+        "Error",
+        "Undefined"
+      ]
+    },
+    {
+      "id": 10,
+      "unit": 1,
+      "question": "What will be the output?\nvar obj= { \"employee\" : { \"name\" : \"John\", \"age\" : 30, \"city\" : \"New York\" } }\nconsole.log(obj.name);",
+      "answer": "undefined",
+      "marks": 1,
+      "previousYear": true,
+      "explanation": "The 'name' property is inside obj.employee, not directly inside obj. So obj.name is undefined. Wrong door.",
+      "options": [
+        "{ \"name\":\"John\",\"age\":30,\"city\":\"New York\" }",
+        "undefined",
+        "Syntax error",
+        "John"
+      ]
+    },
+    {
+      "id": 11,
+      "unit": 1,
+      "question": "Given a person JSON object with employee array where 'pqr' is at index 0 with weekly_lec:[\"Tuesday\"], identify the correct statement to print number of weekly lectures of 'pqr' employee.",
+      "answer": "console.log(person.employee[0].weekly_lec.length);",
+      "marks": 1,
+      "previousYear": true,
+      "explanation": "The employee 'pqr' is at index 0, and weekly_lec is an array. The .length property gives the count of lectures.",
+      "options": [
+        "console.log(person.employee[0].weekly_lec.length())",
+        "console.log(person.employee[0].weekly_lec[0].length)",
+        "console.log(person.employee[1].weekly_lec.length)",
+        "console.log(person.employee[0].weekly_lec.length)"
+      ]
+    },
+    {
+      "id": 12,
+      "unit": 1,
+      "question": "What is the correct way to convert a JavaScript object into a JSON string?\nconst obj = { name: \"John\", age: 30 };",
+      "answer": "const jsonString = JSON.stringify(obj); console.log(jsonString);",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "JSON.stringify() is the standard and correct way to convert an object to a JSON string.",
+      "options": [
+        "JSON.stringify(obj)",
+        "obj.toJSON()",
+        "obj.toString()",
+        "JSON.stringify(obj, null, 2) \u2192 console.log(jsonStringify)"
+      ]
+    },
+    {
+      "id": 13,
+      "unit": 1,
+      "question": "Consider: const jsonObject = { \"name\": \"John\", \"age\": 25, \"city\": \"New York\", \"hobbies\": [\"reading\", \"running\", \"painting\"] }.\nWhich option correctly accesses the second hobby 'running'?",
+      "answer": "jsonObject.hobbies[1]",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Array indexing starts from 0, so first hobby is index 0 and second hobby is index 1.",
+      "options": [
+        "jsonObject.hobbies[0]",
+        "jsonObject.hobbies[1]",
+        "jsonObject.hobbies[2]",
+        "jsonObject.hobbies{\"running\"}"
+      ]
+    },
+    {
+      "id": 14,
+      "unit": 1,
+      "question": "How do you represent a JSON array of objects?",
+      "answer": "{\"students\": [{\"name\":\"Alvin\", \"age\":21, \"city\":\"Mumbai\"}, {\"name\":\"Alex\", \"age\":24, \"city\":\"Delhi\"}]}",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "An array of objects is written using square brackets containing multiple object entries separated by commas.",
+      "options": [
+        "{\"students\": {{\"name\":\"Alvin\",...}}}",
+        "{\"students\"= [{\"name\":\"Alvin\",...}]}",
+        "{\"students\"= {{\"name\":\"Alvin\",...}}}",
+        "{\"students\": [{\"name\":\"Alvin\",\"age\":21,\"city\":\"Mumbai\"},{\"name\":\"Alex\",\"age\":24,\"city\":\"Delhi\"}]}"
+      ]
+    },
+    {
+      "id": 15,
+      "unit": 1,
+      "question": "Consider: const jsonObject = { \"name\": \"John\", \"age\": 25, \"city\": \"New York\" }.\nWhich option correctly accesses the value of the 'age' property?",
+      "answer": "jsonObject[\"age\"]",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Bracket notation is valid and commonly used, especially when property names are dynamic.",
+      "options": [
+        "jsonObject.set{age}",
+        "jsonObject.getValue(\"age\")",
+        "jsonObject[\"age\"]",
+        "jsonObject.value(\"age\")"
+      ]
+    },
+    {
+      "id": 16,
+      "unit": 1,
+      "question": "Identify Output:\nconst user={\"name\":\"XYZ\",\"course\":[\"MATHS\",\"COA\",\"FSD-2\"],\"division\":{\"A1\":25,\"B1\":30,\"C1\":[\"A\",\"B\",\"C\"]}}\nconsole.log(user.name)\nconsole.log(user.course)\nconsole.log(user.division.B1)\nconsole.log(user.division.C1[1])",
+      "answer": "XYZ\n[\"MATHS\", \"COA\", \"FSD-2\"]\n30\nB",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "user.name=XYZ, user.course=full array, user.division.B1=30, user.division.C1[1]=B (index 1 of [A,B,C]).",
+      "options": [
+        "XYZ\n[\"MATHS\",\"COA\",\"FSD-2\"]\n30\nB",
+        "XYZ\nMATHS,COA,FSD-2\n30\nC",
+        "XYZ\nMATHS\n30\nB",
+        "XYZ\nMATHS,COA,FSD-2\nB1\nB"
+      ]
+    },
+    {
+      "id": 17,
+      "unit": 1,
+      "question": "Identify the output:\nvar myJson = {'key':'value', 'key2':'value2'};\nfor(var myKey in myJson) {\n  console.log(\"key:\"+myKey+\", value:\"+myJson[myKey]);\n}",
+      "answer": "key:key, value:value\nkey:key2, value:value2",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "The for...in loop iterates over keys of the JSON object. Each iteration prints the key and its corresponding value.",
+      "options": [
+        "key:key, value:value\nkey:key2, value:value",
+        "key:key, value:value\nkey:key2, value:value2",
+        "key:key, value:value2\nkey:key2, value:value",
+        "key:key2, value:value\nkey:key, value:value2"
+      ]
+    },
+    {
+      "id": 18,
+      "unit": 1,
+      "question": "What is the value of obj?\nvar obj = JSON.parse('{\"fruit\":\"apple\"}', function(a,b) {\n  if(b==\"apple\") return \"orange\"; else return b;\n})\nconsole.log(obj)",
+      "answer": "{ fruit: 'orange' }",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "The reviver function checks if the value is 'apple' and replaces it with 'orange'. So fruit becomes orange.",
+      "options": [
+        "{ fruit: 'apple' }",
+        "{ fruit: 'apple,orange' }",
+        "{ fruit: ['orange','apple'] }",
+        "{ fruit: 'orange' }"
+      ]
+    },
+    {
+      "id": 19,
+      "unit": 1,
+      "question": "Identify the correct output:\nprofiledata='{\"name\":\"yen\",\"age\":30,\"intrest\":[\"travel\",\"science\",{\"movie\":true}],\"myobj\":{\"name\":\"nested\",\"age\":20}}';\nobj=JSON.parse(profiledata);\nconsole.log(obj.myobj.age);",
+      "answer": "20",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "obj.myobj refers to the nested object {name:nested, age:20}, so .age gives 20.",
+      "options": [
+        "20",
+        "30",
+        "null",
+        "undefined"
+      ]
+    },
+    {
+      "id": 20,
+      "unit": 1,
+      "question": "Identify the correct output:\nprofiledata='{\"name\":\"yen\",\"age\":30,...}';\nobj=JSON.parse(profiledata);\nconsole.log(profiledata.age);",
+      "answer": "undefined",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "profiledata is a string, not an object. Strings don't have an .age property. Use obj.age instead.",
+      "options": [
+        "20",
+        "undefined",
+        "30",
+        "null"
+      ]
+    },
+    {
+      "id": 21,
+      "unit": 1,
+      "question": "Identify the correct output:\nobj=JSON.parse(profiledata);\nconsole.log(obj.intrest[2].movie);\nwhere intrest=[\"travel\",\"science\",{\"movie\":true}]",
+      "answer": "true",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "intrest[2] is the object {movie:true}. Accessing .movie gives true.",
+      "options": [
+        "false",
+        "undefined",
+        "true",
+        "Error"
+      ]
+    },
+    {
+      "id": 22,
+      "unit": 1,
+      "question": "Identify the correct output:\nobj=JSON.parse(profiledata);\nconsole.log(obj.intrest[0]);\nwhere intrest=[\"travel\",\"science\",{\"movie\":true}]",
+      "answer": "travel",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "intrest[0] is the first element of the array, which is the string 'travel'.",
+      "options": [
+        "science",
+        "movie",
+        "null",
+        "travel"
+      ]
+    },
+    {
+      "id": 23,
+      "unit": 1,
+      "question": "let person = { name: \"John\", age: 25 };\nWhich line of code correctly updates the age to 30?",
+      "answer": "person[\"age\"] = 30",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Bracket notation person[\"age\"] = 30 is a valid way to update an object property.",
+      "options": [
+        "person.age == 30;",
+        "person[\"age\"] = 30",
+        "person(age) = 30",
+        "update person.age = 30"
+      ]
+    },
+    {
+      "id": 24,
+      "unit": 1,
+      "question": "Write a script of JSON array containing objects and display the same in console.",
+      "answer": "Define a JSON array with multiple objects and use console.log() to display.",
+      "marks": 2,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const students = [\n  { name: \"Alvin\", age: 21, city: \"Mumbai\" },\n  { name: \"Alex\", age: 24, city: \"Delhi\" },\n  { name: \"Sam\", age: 22, city: \"Pune\" }\n];\nconsole.log(students);"
+    },
+    {
+      "id": 25,
+      "unit": 1,
+      "question": "Write a JSON script by entering user detail of three different persons having same age group in string format method. Print: (1) User Details (2) Name of 2nd person and his/her age.",
+      "answer": "Define users array as JSON string, parse it, print all details and user[1].name + user[1].age.",
+      "marks": 2,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const userStr = '[{\"name\":\"Raj\",\"age\":20,\"city\":\"Surat\"},{\"name\":\"Piya\",\"age\":20,\"city\":\"Vadodara\"},{\"name\":\"Om\",\"age\":20,\"city\":\"Rajkot\"}]';\nconst users = JSON.parse(userStr);\nconsole.log(\"User Details:\", users);\nconsole.log(\"2nd Person:\", users[1].name, \"-\", users[1].age);"
+    },
+    {
+      "id": 26,
+      "unit": 1,
+      "question": "Write a JSON script to store information related to books based on their id, topic, edition and author. (Minimum details of three books having id=1,2,3)",
+      "answer": "Define a books JSON array with objects containing id, topic, edition, author.",
+      "marks": 2,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const books = [\n  { id: 1, topic: \"Node.js\", edition: 3, author: \"Ryan Dahl\" },\n  { id: 2, topic: \"JavaScript\", edition: 5, author: \"David Flanagan\" },\n  { id: 3, topic: \"JSON & APIs\", edition: 2, author: \"James Clark\" }\n];\nconsole.log(books);"
+    },
+    {
+      "id": 27,
+      "unit": 1,
+      "question": "Write a function 'FirstAndLast' that takes an array, returns an object with the first element as key and last element as value.\nExample: ['ABC','DEF','Employee','Manager'] \u2192 { ABC: 'Manager' }",
+      "answer": "Use array[0] as key and array[array.length-1] as value to construct the return object.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "function FirstAndLast(arr) {\n  return { [arr[0]]: arr[arr.length - 1] };\n}\nconst result = FirstAndLast(['ABC', 'DEF', 'Employee', 'Manager']);\nconsole.log(result); // { ABC: 'Manager' }"
+    },
+    {
+      "id": 28,
+      "unit": 1,
+      "question": "Write a JSON script to define Name, DOB, Age and birthplace of one person. Print his birthdate in console as well as in chrome after clicking a birthdate button.",
+      "answer": "Define person object, print DOB to console, use HTML button + JS onclick to show in browser.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "// Node.js console part\nconst person = { name: \"Dixit\", dob: \"2005-07-15\", age: 20, birthplace: \"Ahmedabad\" };\nconsole.log(\"Birthdate:\", person.dob);\n\n// HTML/Browser part:\n// <button onclick=\"showDOB()\">Show Birthdate</button>\n// <p id=\"out\"></p>\n// <script>\n//   const p = { name: \"Dixit\", dob: \"2005-07-15\" };\n//   function showDOB(){ document.getElementById('out').innerText = p.dob; }\n// </script>"
+    },
+    {
+      "id": 29,
+      "unit": 1,
+      "question": "Write a script to define two JSON objects 'division1' and 'division2' having an array to store 5 names of students along with their roll number and list of subjects they opted.",
+      "answer": "Define two objects each with student arrays containing name, roll, and subjects[].",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const division1 = { students: [\n  { name: \"Raj\", roll: 1, subjects: [\"Math\", \"FSD\"] },\n  { name: \"Piya\", roll: 2, subjects: [\"DS\", \"OS\"] },\n  { name: \"Om\", roll: 3, subjects: [\"FSD\", \"AI\"] },\n  { name: \"Krish\", roll: 4, subjects: [\"Math\", \"OS\"] },\n  { name: \"Eva\", roll: 5, subjects: [\"AI\", \"FSD\"] }\n]};\nconst division2 = { students: [\n  { name: \"Sam\", roll: 1, subjects: [\"FSD\", \"COA\"] },\n  { name: \"Nia\", roll: 2, subjects: [\"Math\", \"DS\"] },\n  { name: \"Leo\", roll: 3, subjects: [\"OS\", \"AI\"] },\n  { name: \"Mia\", roll: 4, subjects: [\"FSD\", \"Math\"] },\n  { name: \"Jay\", roll: 5, subjects: [\"DS\", \"COA\"] }\n]};\nconsole.log(division1, division2);"
+    },
+    {
+      "id": 30,
+      "unit": 1,
+      "question": "Write a JS to store an array of objects having height and name. Display name and height of person with highest height.",
+      "answer": "Use reduce() to find max height, then print name and height.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const people = [\n  { name: \"Raj\", height: 175 },\n  { name: \"Om\", height: 182 },\n  { name: \"Piya\", height: 160 }\n];\nconst tallest = people.reduce((a, b) => a.height > b.height ? a : b);\nconsole.log(tallest.name, tallest.height);"
+    },
+    {
+      "id": 31,
+      "unit": 1,
+      "question": "Write a script to define two JSON objects 'division1' and 'division2' having arrays of student names. Sort names alphabetically and write to file. Both divisions visible with sorted names in file.",
+      "answer": "Sort each division's names using .sort(), write to file using fs.writeFileSync() with JSON.stringify.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const fs = require('fs');\nconst division1 = { students: [\"Raj\", \"Om\", \"Piya\", \"Krish\", \"Eva\"] };\nconst division2 = { students: [\"Sam\", \"Nia\", \"Leo\", \"Mia\", \"Jay\"] };\ndivision1.students.sort();\ndivision2.students.sort();\nconst output = JSON.stringify({ division1, division2 }, null, 2);\nfs.writeFileSync('divisions.txt', output);\nconsole.log(output);"
+    },
+    {
+      "id": 32,
+      "unit": 1,
+      "question": "Write a JSON object which contains array of 3 objects. Each object contains 2 properties name and age. Sort array values by age in descending order. Print name as per sorted age.",
+      "answer": "Define array of objects, sort by age descending using sort(), print names in sorted order.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const data = [\n  { name: \"Raj\", age: 22 },\n  { name: \"Om\", age: 19 },\n  { name: \"Piya\", age: 25 }\n];\ndata.sort((a, b) => b.age - a.age);\ndata.forEach(p => console.log(p.name));\n// Output: Piya, Raj, Om"
+    },
+    {
+      "id": 33,
+      "unit": 1,
+      "question": "Write one JSON string with date property (yyyy-mm-dd) and print date in India Standard Time.",
+      "answer": "Parse the date string and use toLocaleString with IST timezone option.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const jsonStr = '{\"event\":\"Exam\",\"date\":\"2026-04-15\"}';\nconst obj = JSON.parse(jsonStr);\nconst d = new Date(obj.date);\nconsole.log(d.toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }));"
+    },
+    {
+      "id": 34,
+      "unit": 1,
+      "question": "Create a JSON object named Home Expenses with monthly expenses of transport, food bill, and names of family members including mother, father, brother and sister. Print expenses of father with his name.",
+      "answer": "Create nested JSON with expenses and family members, then access and print father's data.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const HomeExpenses = {\n  transport: 3000, food: 5000, bill: 2000,\n  family: [\n    { name: \"Mother\", expense: 1500 },\n    { name: \"Father\", expense: 2500 },\n    { name: \"Brother\", expense: 1000 },\n    { name: \"Sister\", expense: 800 }\n  ]\n};\nconst father = HomeExpenses.family[1];\nconsole.log(father.name, father.expense);"
+    },
+    {
+      "id": 35,
+      "unit": 1,
+      "question": "Print 'Hi ! We are students of LJU . Exam - FSD2' in console from the given complex nested JSON object `a`.\nconst a = { \"A\":\"LJU\", \"B\":[\"CSE\",{M:[{N:\"FSD2\"},\"Exam\"]}], \"C\":[{\"D\":\"Hi\",\"E\":['are',4,{F:['semester','We']}]}], \"G\":{\"H\":\"students\",\"I\":[\"of\",\"!\"]}, \"J\":[{\"K\":\".\",\"L\":\"-\"},\"FSD-2\"] }",
+      "answer": "Navigate the nested structure: a.C[0].D + a.G.I[1] + a.C[0].E[2].F[1] + a.C[0].E[0] + a.G.H + a.G.I[0] + a.A + a.J[0].K + a.B[1].M[1] + a.J[0].L + a.B[1].M[0].N",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const a = {\n  \"A\":\"LJU\",\n  \"B\":[\"CSE\",{M:[{N:\"FSD2\"},\"Exam\"]}],\n  \"C\":[{\"D\":\"Hi\",\"E\":['are',4,{F:['semester','We']}]}],\n  \"G\":{\"H\":\"students\",\"I\":[\"of\",\"!\"]},\n  \"J\":[{\"K\":\".\",\"L\":\"-\"},\"FSD-2\"]\n};\nconsole.log(\n  a.C[0].D, a.G.I[1], a.C[0].E[2].F[1], a.C[0].E[0],\n  a.G.H, a.G.I[0], a.A, a.J[0].K,\n  a.B[1].M[1], a.J[0].L, a.B[1].M[0].N\n);"
+    },
+    {
+      "id": 36,
+      "unit": 1,
+      "question": "Print 'Ramesh got 99 outof 100 marks and secure 1st rank.' in console from the given JSON object `a`.",
+      "answer": "Access: a.Name, a.joints[1], a.Grade.Total[2], a.joints[0], a.Range.opt, a.Grade.Type, a.joints[2], a.Range.type[0], a.achive[0].place[0]+a.achive[1].Ordinalindicator, a.achive[0].Rank",
+      "marks": 5,
+      "previousYear": true,
+      "type": "programming",
+      "code": "const a = {\n  \"Name\":\"Ramesh\",\n  \"Subects\":[\"Maths\",\"Scence\",\"chemistry\"],\n  \"Grade\":{\"Type\":\"marks\",\"Total\":[88,90,99,87]},\n  \"Range\":{\"opt\":\"100\",\"type\":[\"secure\",\"subject\",\"class\"]},\n  \"achive\":[{\"Rank\":\"rank\",\"place\":[1,2,3]},{\"Ordinalindicator\":\"st\"},\"12\"],\n  \"joints\":['outof','got','and']\n};\nconsole.log(\n  a.Name, a.joints[1], a.Grade.Total[2], a.joints[0],\n  a.Range.opt, a.Grade.Type, a.joints[2], a.Range.type[0],\n  a.achive[0].place[0]+a.achive[1].Ordinalindicator, a.achive[0].Rank+\".\"\n);"
+    },
+    {
+      "id": 37,
+      "unit": 2,
+      "question": "Which function is used to include modules in Node.js?",
+      "answer": "require()",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "Node.js uses require() to import core, local, or third-party modules. Basically the bring-that-here command.",
+      "options": [
+        "include();",
+        "require();",
+        "attach();",
+        "None of the above"
+      ]
+    },
+    {
+      "id": 38,
+      "unit": 2,
+      "question": "Which of the following is true about fs module of Node?",
+      "answer": "Both of the above (has sync and async forms; async callback has error as first param)",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "The fs module provides both synchronous and asynchronous methods. Async methods use a callback where the first parameter is the error.",
+      "options": [
+        "fs module has sync and async methods only",
+        "Async methods use callback with error as first param only",
+        "Both of the above",
+        "None of the above"
+      ]
+    },
+    {
+      "id": 39,
+      "unit": 2,
+      "question": "Which of the following statements are true about JavaScript?",
+      "answer": "JS is both Server Side and Client Side Language.",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "JavaScript runs in browsers (client-side) and on Node.js servers (server-side). It does double duty.",
+      "options": [
+        "js is Server Side Language only",
+        "js is Client Side Language only",
+        "js is both Server Side and Client Side",
+        "None of the above"
+      ]
+    },
+    {
+      "id": 40,
+      "unit": 2,
+      "question": "Identify output:\nconsole.log(pm.basename(\"D:/hello/abc/1.doc\"));\nWhere pm is an object of path module.",
+      "answer": "1.doc",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "path.basename() returns the last part of the path, including file name and extension.",
+      "options": [
+        "D:/hello/abc",
+        "D:/hello/abc/1.doc",
+        "1.doc",
+        "doc"
+      ]
+    },
+    {
+      "id": 41,
+      "unit": 2,
+      "question": "Which option correctly demonstrates usage of the Path module to render only the filename including its extension?",
+      "answer": "path.basename(\"E:/abc/file.txt\")",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "basename() is the correct method. fullname, filename, and name don't exist in the path module.",
+      "options": [
+        "path.fullname(\"E:/abc/file.txt\")",
+        "path.filename(\"E:/abc/file.txt\")",
+        "path.name(\"E:/abc/file.txt\")",
+        "path.basename(\"E:/abc/file.txt\")"
+      ]
+    },
+    {
+      "id": 42,
+      "unit": 2,
+      "question": "Which method is used to delete a file using the 'fs' module?",
+      "answer": "fs.unlink()",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "fs.unlink() removes a file. 'Unlink' sounds dramatic, but it just means delete.",
+      "options": [
+        "fs.removeFile()",
+        "fs.unlink()",
+        "fs.delete()",
+        "fs.unlinkFile()"
+      ]
+    },
+    {
+      "id": 43,
+      "unit": 2,
+      "question": "Which of the following is an advantage of using Node.js?",
+      "answer": "It has a non-blocking I/O model",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Node.js handles many tasks efficiently because it does not wait for one I/O task to finish before moving to the next.",
+      "options": [
+        "It is a statically typed language",
+        "It is a compiled language",
+        "It has a large standard library",
+        "It has a non-blocking I/O model"
+      ]
+    },
+    {
+      "id": 44,
+      "unit": 2,
+      "question": "Identify the correct code which produces:\nD:/ABC/DEMO\n.txt\nabc.txt\nUsing path module methods.",
+      "answer": "pm.dirname(), pm.extname(), pm.basename() in sequence",
+      "marks": 1,
+      "previousYear": false,
+      "type": "programming",
+      "code": "var pm=require(\"path\");\npath1=pm.dirname(\"D:/ABC/DEMO/abc.txt\");\nconsole.log(path1);\npath2=pm.extname(\"D:/ABC/DEMO/abc.txt\");\nconsole.log(path2);\npath3=pm.basename(\"D:/ABC/DEMO/abc.txt\");\nconsole.log(path3);",
+      "options": [
+        "pm.dir() + pm.extension() + pm.base()",
+        "pm.dirname() + pm.extname() + pm.basename()",
+        "pm.dir() + pm.ext() + pm.base()",
+        "pm.directory() + pm.extension() + pm.file()"
+      ]
+    },
+    {
+      "id": 45,
+      "unit": 2,
+      "question": "Identify the equivalent code using pm.parse() that produces same output as: pm.basename(path) + split('.'). Outputs Filename=some and Extension=.txt",
+      "answer": "var ans=pm.parse(path); console.log(\"Filename=\" +ans.name); console.log(\"Extension=\" +ans.ext);",
+      "marks": 1,
+      "previousYear": true,
+      "explanation": "pm.parse() returns an object with name (filename without ext) and ext (extension). Cleaner than splitting manually.",
+      "options": [
+        "ans.filename + ans.ext",
+        "ans.filename + ans.extension",
+        "ans.filename + pm.extname(path)",
+        "ans.name + ans.ext"
+      ]
+    },
+    {
+      "id": 46,
+      "unit": 2,
+      "question": "Which code deletes only contents of 'example.txt' and keeps the file as it is?",
+      "answer": "var fs=require(\"fs\"); fs.writeFile(\"example.txt\",\"\" , (err)=>{ console.log(err); });",
+      "marks": 1,
+      "previousYear": true,
+      "explanation": "Writing an empty string to the file clears its contents while keeping the file intact.",
+      "options": [
+        "fs.writeFile(\"\",\"example.txt\",(err)=>...)",
+        "fs.writeFile(\"example.txt\",\"\",(err)=>...)",
+        "fs.writeFile(\"\",\"example.txt\",(data,err)=>...)",
+        "fs.writeFile(\"\",\"example.txt\",(data)=>...)"
+      ]
+    },
+    {
+      "id": 47,
+      "unit": 2,
+      "question": "What will be the output?\nvar pm=require(\"path\");\next = pm.extname(\"D:/LJ/abc.text\")\nif(ext == \".txt\"){\n  console.log(\"Text Document\");\n}else {\n  console.log(\"Not a text Document\");\n}",
+      "answer": "Not a text Document",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "The extension is .text, not .txt, so the condition fails and the else block runs.",
+      "options": [
+        "Text Document",
+        "Not a text Document",
+        "Error: No such method extname()",
+        "Error: No such method require"
+      ]
+    },
+    {
+      "id": 48,
+      "unit": 2,
+      "question": "What will be the output?\nvar ps=require(\"fs\");\nps.writeFileSync(\"Hello.txt\",\"Hello ! How are you !\")\nconsole.log(ps.readFileSync(\"Hello.txt\"))",
+      "answer": "<Buffer 48 65 6c 6c 6f 20 21 20 48 6f 77 20 61 72 65 20 79 6f 75 20 21>",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Without encoding like 'utf-8', readFileSync returns raw buffer data, not a plain string.",
+      "options": [
+        "Hello ! How are you",
+        "Error\"Hello.txt\" doesn't exist",
+        "null",
+        "<Buffer 48 65 6c 6c 6f 20 21 20 48 6f 77 20 61 72 65 20 79 6f 75 20 21>"
+      ]
+    },
+    {
+      "id": 49,
+      "unit": 2,
+      "question": "Which option demonstrates correct usage of fs.readFile method to read a file asynchronously?",
+      "answer": "fs.readFile('file.txt', 'utf-8', (err, data) => { console.log(data) });",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Async readFile takes path, encoding, and callback. The callback receives err first, then data.",
+      "options": [
+        "fs.readFile('file.txt',(data)=>...)",
+        "fs.readFile('file.txt','utf-8',(err,data)=>{ console.log(data) })",
+        "fs.readFile('file.txt','utf-8'); console.log(read)",
+        "fs.readFile('file.txt','this',{...})"
+      ]
+    },
+    {
+      "id": 50,
+      "unit": 2,
+      "question": "What will be the output of code with readFileSync (no encoding) then async readFile with data.toString() then console.log('Program ended')? File has 'hello students'.",
+      "answer": "<Buffer 68 65 6c 6c 6f 20...>\nProgram ended\nhello students",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Sync runs first (buffer), then 'Program ended', then the async callback fires last with the string.",
+      "options": [
+        "<Buffer...>\nhello students\nProgram ended",
+        "<Buffer...>\nProgram ended\nhello students",
+        "hello students\n<Buffer...>\nProgram ended",
+        "hello students\nProgram ended"
+      ]
+    },
+    {
+      "id": 51,
+      "unit": 2,
+      "question": "How do we get the filename portion of a path to the file in Node.js?",
+      "answer": "path.basename()",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "path.basename() returns just the filename part including extension from a full path.",
+      "options": [
+        "path.ext()",
+        "path.basename()",
+        "path.dirname()",
+        "path.extname()"
+      ]
+    },
+    {
+      "id": 52,
+      "unit": 2,
+      "question": "What will be output?\nwriteFileSync('source.txt','Hello');\nwriteFileSync('source1.txt','World');\ndata=readFileSync('source.txt','utf-8');\ndata2=JSON.stringify(data);\nappendFileSync('source1.txt',data2);",
+      "answer": "World\"Hello\"",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "source1.txt has 'World', then 'Hello' is JSON.stringify'd to '\"Hello\"' and appended \u2192 World\"Hello\".",
+      "options": [
+        "Hello World",
+        "Hello World",
+        "World Hello",
+        "World\"Hello\""
+      ]
+    },
+    {
+      "id": 53,
+      "unit": 2,
+      "question": "Identify the output:\nvar path=require(\"path\");\nlet result = path.basename('/public_html/home/index.html','.html');\nconsole.log(result);",
+      "answer": "index",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "When a second argument (extension) is passed to basename(), it strips that extension from the result.",
+      "options": [
+        "index",
+        "index.html",
+        ".html",
+        "home"
+      ]
+    },
+    {
+      "id": 54,
+      "unit": 2,
+      "question": "Identify the output:\neventEmitter.on('scream', myEventHandler);\neventEmitter.emit('scream');\nwhere handler prints 'I hear a scream!'",
+      "answer": "I hear a scream!",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "emit() triggers the registered event, and the listener callback runs printing the message once.",
+      "options": [
+        "I hear a scream!!!",
+        "I hear a scream!",
+        "I didn't hear a scream!",
+        "I hear a scream!I hear a scream!"
+      ]
+    },
+    {
+      "id": 55,
+      "unit": 2,
+      "question": "What function is used to fire an event?",
+      "answer": "emit()",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "emit() is used to trigger an event in Node.js.",
+      "options": [
+        "fire()",
+        "calc()",
+        "listner()",
+        "emit()"
+      ]
+    },
+    {
+      "id": 56,
+      "unit": 2,
+      "question": "Which method is used to bind connection event with its handler?",
+      "answer": "on()",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "on() registers an event listener for a specific event name.",
+      "options": [
+        "emit()",
+        "on()",
+        "event()",
+        "listeners()"
+      ]
+    },
+    {
+      "id": 57,
+      "unit": 2,
+      "question": "Which class is used to create and consume custom events in Node.js?",
+      "answer": "EventEmitter",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "EventEmitter is the class that powers custom events in Node.js.",
+      "options": [
+        "Events",
+        "NodeEvent",
+        "Emit",
+        "EventEmitter"
+      ]
+    },
+    {
+      "id": 58,
+      "unit": 2,
+      "question": "Identify error/output:\nee.on('hii',listener);\nee.on('hii',listener2);\nconsole.log(ee.listenerCount('hii'));\nwhere two listeners are registered.",
+      "answer": "2",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Two listeners are registered for 'hii'. listenerCount() returns 2.",
+      "options": [
+        "1",
+        "2",
+        "Thanks\nBye\nThanks\nBye",
+        "2\nThanks\nBye"
+      ]
+    },
+    {
+      "id": 59,
+      "unit": 2,
+      "question": "How can you check the number of listeners for a specific event in Node.js?",
+      "answer": "listenerCount()",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "emitter.listenerCount('eventName') returns the number of listeners attached to that event.",
+      "options": [
+        "getListenersCount()",
+        "countListener()",
+        "CountListen()",
+        "listenerCount()"
+      ]
+    },
+    {
+      "id": 60,
+      "unit": 2,
+      "question": "What will be output?\neventEmitter.on('myEvent', fun1);\neventEmitter.on('myEvent', fun2);\neventEmitter.removeListener('myEvent', fun2);\neventEmitter.emit('myEvent', 'LJU');\nfun1 logs 'Message from fun1: msg', fun2 logs 'Message from fun2: msg'",
+      "answer": "Message from fun1: LJU",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "fun2 is removed before emit, so only fun1 runs and prints Message from fun1: LJU.",
+      "options": [
+        "Message from fun1: LJU\nMessage from fun2: LJU",
+        "Message from fun1: LJU",
+        "Message from fun2: LJU",
+        "Generates an Error"
+      ]
+    },
+    {
+      "id": 61,
+      "unit": 2,
+      "question": "Which of the following best describes the Node.js event loop?",
+      "answer": "It allows Node.js to perform non-blocking I/O operations",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "The event loop helps Node.js stay fast and responsive by handling async operations without blocking execution.",
+      "options": [
+        "It is a blocking synchronous model",
+        "It allows Node.js to perform non-blocking I/O",
+        "It is used only for HTTP requests",
+        "It runs multiple threads"
+      ]
+    },
+    {
+      "id": 62,
+      "unit": 2,
+      "question": "Which core module in Node.js is used for handling file operations?",
+      "answer": "fs",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "The 'fs' (File System) module is Node.js's built-in way to read, write, update and delete files.",
+      "options": [
+        "path",
+        "http",
+        "fs",
+        "events"
+      ]
+    },
+    {
+      "id": 63,
+      "unit": 2,
+      "question": "What command is used to install packages locally in a Node.js project using npm?",
+      "answer": "npm install package-name",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "npm install package-name installs the package locally in node_modules.",
+      "options": [
+        "npm start",
+        "npm install package-name",
+        "npm update",
+        "npm run"
+      ]
+    },
+    {
+      "id": 64,
+      "unit": 2,
+      "question": "Which of the following is true about callbacks in Node.js?",
+      "answer": "They enable non-blocking asynchronous operations",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Callbacks let Node.js continue executing code while waiting for I/O operations to finish.",
+      "options": [
+        "They always block execution",
+        "They are synchronous functions",
+        "They enable non-blocking async operations",
+        "They are only for error handling"
+      ]
+    },
+    {
+      "id": 65,
+      "unit": 2,
+      "question": "Which method of the path module returns the directory name of a file path?",
+      "answer": "path.dirname()",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "path.dirname() returns the folder path, stripping the filename from the end.",
+      "options": [
+        "path.basename()",
+        "path.dirname()",
+        "path.extname()",
+        "path.parse()"
+      ]
+    },
+    {
+      "id": 66,
+      "unit": 2,
+      "question": "Describe the role of the package.json file in a Node.js project and how npm manages dependencies.",
+      "answer": "package.json is the manifest of a Node.js project. It stores metadata (name, version, description), lists dependencies and devDependencies, defines scripts (start, test), and specifies the Node.js engine version. npm reads this file to install all required packages via npm install, tracking exact version ranges for reproducible installs.",
+      "marks": 3,
+      "previousYear": false,
+      "explanation": "Think of package.json as the recipe card \u2014 it tells npm exactly what ingredients (packages) to bring and in what version."
+    },
+    {
+      "id": 67,
+      "unit": 2,
+      "question": "Explain the difference between synchronous and asynchronous methods in the fs module with an example of each.",
+      "answer": "Synchronous methods block execution until the operation completes (readFileSync). Asynchronous methods use callbacks and don't block \u2014 the program continues and the callback fires when done (readFile). Async is preferred for servers to avoid blocking other requests.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const fs = require('fs');\n// Synchronous \u2014 blocks until done\nconst data = fs.readFileSync('file.txt', 'utf-8');\nconsole.log(data);\n\n// Asynchronous \u2014 non-blocking\nfs.readFile('file.txt', 'utf-8', (err, data) => {\n  if (err) return console.error(err);\n  console.log(data);\n});\nconsole.log('This runs BEFORE the async callback!');"
+    },
+    {
+      "id": 68,
+      "unit": 2,
+      "question": "Write a Node.js program using the path module to take '/user/docs/report.txt' and print: The directory name, The base file name, The file extension.",
+      "answer": "Use dirname(), basename(), extname() from path module.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const path = require('path');\nconst filePath = '/user/docs/report.txt';\nconsole.log('Directory:', path.dirname(filePath));\nconsole.log('Filename:', path.basename(filePath));\nconsole.log('Extension:', path.extname(filePath));"
+    },
+    {
+      "id": 69,
+      "unit": 2,
+      "question": "Write Node.js script to copy content of one file to the other. Data fetched from source.txt and insert to destination.txt.",
+      "answer": "Read source.txt with readFileSync or readFile, then write data to destination.txt.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const fs = require('fs');\nconst data = fs.readFileSync('source.txt', 'utf-8');\nfs.writeFileSync('destination.txt', data);\nconsole.log('File copied successfully!');"
+    },
+    {
+      "id": 70,
+      "unit": 2,
+      "question": "Write a program to demonstrate various methods of path module in Node.js.",
+      "answer": "Demonstrate dirname, basename, extname, parse, join, sep.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const path = require('path');\nconst p = 'D:/LJU/FSD2/exam.txt';\nconsole.log('dirname:', path.dirname(p));\nconsole.log('basename:', path.basename(p));\nconsole.log('extname:', path.extname(p));\nconsole.log('parse:', path.parse(p));\nconsole.log('join:', path.join('D:/LJU', 'FSD2', 'exam.txt'));\nconsole.log('sep:', path.sep);"
+    },
+    {
+      "id": 71,
+      "unit": 2,
+      "question": "Write a Node.js program to sort an integer array where all elements are available in a file separated by white space. Print sorted array on server.",
+      "answer": "Read file, split by whitespace, parse to ints, sort numerically, serve on HTTP.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const fs = require('fs');\nconst http = require('http');\nconst data = fs.readFileSync('numbers.txt', 'utf-8');\nconst arr = data.split(' ').map(Number).sort((a,b)=>a-b);\nhttp.createServer((req, res) => {\n  res.writeHead(200);\n  res.end('Sorted: ' + arr.join(', '));\n}).listen(3000);"
+    },
+    {
+      "id": 72,
+      "unit": 2,
+      "question": "Write a Node.js script to write contents to the file in original manner. Delete file after finishing writing.",
+      "answer": "writeFileSync then fs.unlinkSync() to delete after writing.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const fs = require('fs');\nfs.writeFileSync('temp.txt', 'Hello! This is the content.');\nconsole.log('Written successfully');\nfs.unlinkSync('temp.txt');\nconsole.log('File deleted successfully');"
+    },
+    {
+      "id": 73,
+      "unit": 2,
+      "question": "Write Node.js script: Write 'You are creating a file' to help.txt, append 'you are appending data', read and print, then print 'Thanks for using my program'. All async, sequence maintained.",
+      "answer": "Use nested callbacks: writeFile \u2192 appendFile \u2192 readFile \u2192 console.log in sequence.",
+      "marks": 4,
+      "previousYear": true,
+      "type": "programming",
+      "code": "const fs = require('fs');\nfs.writeFile('help.txt', 'You are creating a file', (err) => {\n  if (err) throw err;\n  fs.appendFile('help.txt', '\\nyou are appending data', (err) => {\n    if (err) throw err;\n    fs.readFile('help.txt', 'utf-8', (err, data) => {\n      if (err) throw err;\n      console.log(data);\n      console.log('Thanks for using my program');\n    });\n  });\n});"
+    },
+    {
+      "id": 74,
+      "unit": 2,
+      "question": "Write Node.js script: Write 'This is data' to new.txt, append 'That is data', read and print, then print 'Thank you for using program'. All synchronous.",
+      "answer": "Use writeFileSync, appendFileSync, readFileSync in sequence.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const fs = require('fs');\nfs.writeFileSync('new.txt', 'This is data');\nfs.appendFileSync('new.txt', '\\nThat is data');\nconst content = fs.readFileSync('new.txt', 'utf-8');\nconsole.log(content);\nconsole.log('Thank you for using program');"
+    },
+    {
+      "id": 75,
+      "unit": 2,
+      "question": "Write Node.js program:\n1) Write file with 5 random elements separated by whitespace\n2) Append sorted array with 'Sorted array:'\n3) Find max and append with 'maximum number='",
+      "answer": "Write, sort, find max, append each result to the file.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const fs = require('fs');\nconst nums = [42, 15, 8, 99, 33];\nfs.writeFileSync('data.txt', nums.join(' '));\nconst sorted = [...nums].sort((a,b)=>a-b);\nfs.appendFileSync('data.txt', '\\nSorted array: ' + sorted.join(' '));\nconst max = Math.max(...nums);\nfs.appendFileSync('data.txt', '\\nmaximum number=' + max);\nconsole.log(fs.readFileSync('data.txt', 'utf-8'));"
+    },
+    {
+      "id": 76,
+      "unit": 2,
+      "question": "Write function 'ArrayToObject' which takes array of arrays, returns key-value pair object, stores in arraytoobject.txt.\nInput=[['Country','India'],['State','Gujarat'],['City','Ahmedabad']]",
+      "answer": "Use reduce() to convert array of pairs to object, then write to file.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const fs = require('fs');\nfunction ArrayToObject(arr) {\n  return arr.reduce((obj, [key, val]) => { obj[key] = val; return obj; }, {});\n}\nconst input = [['Country','India'],['State','Gujarat'],['City','Ahmedabad']];\nconst result = ArrayToObject(input);\nconsole.log(result);\nfs.writeFileSync('arraytoobject.txt', JSON.stringify(result, null, 2));"
+    },
+    {
+      "id": 77,
+      "unit": 2,
+      "question": "Write Node.js CRUD file management:\n1) Create folder 'Hello'\n2) Create abc.txt in it with data\n3) Add more data at last\n4) Read without buffer\n5) Rename file\n6) Delete both file and folder",
+      "answer": "Use mkdirSync, writeFileSync, appendFileSync, readFileSync, renameSync, unlinkSync, rmdirSync.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const fs = require('fs');\nfs.mkdirSync('Hello');\nfs.writeFileSync('Hello/abc.txt', 'Initial data');\nfs.appendFileSync('Hello/abc.txt', '\\nAppended data');\nconsole.log(fs.readFileSync('Hello/abc.txt', 'utf-8'));\nfs.renameSync('Hello/abc.txt', 'Hello/renamed.txt');\nfs.unlinkSync('Hello/renamed.txt');\nfs.rmdirSync('Hello');\nconsole.log('All operations done!');"
+    },
+    {
+      "id": 78,
+      "unit": 2,
+      "question": "Write Node.js script using event handling for erroneous triangle:\n(1) If any side is negative \u2192 'Sides must be positive'\n(2) If perimeter is negative \u2192 'Perimeter must be positive'\nBoth in sequence.",
+      "answer": "Use EventEmitter, register two events, emit them in sequence with triangle validation.",
+      "marks": 5,
+      "previousYear": true,
+      "type": "programming",
+      "code": "const events = require('events');\nconst ee = new events.EventEmitter();\nconst a = -3, b = 4, c = 5;\nee.on('negSide', () => console.log('Sides must be positive'));\nee.on('negPerimeter', () => console.log('Perimeter must be positive'));\nif (a < 0 || b < 0 || c < 0) ee.emit('negSide');\nif ((a + b + c) < 0) ee.emit('negPerimeter');"
+    },
+    {
+      "id": 79,
+      "unit": 2,
+      "question": "Write Node.js script: Create two listeners for a common event, call callbacks, print count. Remove one listener, call remaining, print remaining count.",
+      "answer": "Register 2 listeners, emit, listenerCount, removeListener, emit again, listenerCount again.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const events = require('events');\nconst ee = new events.EventEmitter();\nconst l1 = () => console.log('Listener 1');\nconst l2 = () => console.log('Listener 2');\nee.on('test', l1);\nee.on('test', l2);\nconsole.log('Total:', ee.listenerCount('test'));\nee.emit('test');\nee.removeListener('test', l2);\nconsole.log('After remove:', ee.listenerCount('test'));\nee.emit('test');"
+    },
+    {
+      "id": 80,
+      "unit": 2,
+      "question": "What do you understand by an Event Emitter in Node.js?",
+      "answer": "EventEmitter is a class in Node.js (from the 'events' module) that enables objects to emit named events and attach listener functions that respond to those events. It forms the core of Node.js's event-driven architecture. Key methods: on() to register, emit() to fire, once() for one-time listeners, removeListener() to detach, listenerCount() to count active listeners.",
+      "marks": 2,
+      "previousYear": false,
+      "explanation": "EventEmitter is the backbone of the event system \u2014 think of it as a walkie-talkie: one side emits, the other listens."
+    },
+    {
+      "id": 81,
+      "unit": 2,
+      "question": "Create an event emitter instance and register a couple of callbacks.",
+      "answer": "require events, new EventEmitter, use .on() to register listeners, .emit() to fire.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const events = require('events');\nconst emitter = new events.EventEmitter();\nemitter.on('greet', (name) => console.log('Hello, ' + name));\nemitter.on('farewell', (name) => console.log('Goodbye, ' + name));\nemitter.emit('greet', 'LJU');\nemitter.emit('farewell', 'LJU');"
+    },
+    {
+      "id": 82,
+      "unit": 2,
+      "question": "Explain Node.js events with appropriate example with all event methods.",
+      "answer": "Node.js event system uses EventEmitter class. Key methods: on(), emit(), once(), removeListener(), removeAllListeners(), listenerCount(), listeners().",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const events = require('events');\nconst ee = new events.EventEmitter();\nconst cb = () => console.log('on: triggered');\nee.on('myEvent', cb);\nee.once('myEvent', () => console.log('once: fires only once'));\nconsole.log('Count:', ee.listenerCount('myEvent'));\nee.emit('myEvent');\nee.emit('myEvent');\nee.removeListener('myEvent', cb);\nee.removeAllListeners('myEvent');\nconsole.log('Remaining:', ee.listenerCount('myEvent'));"
+    },
+    {
+      "id": 83,
+      "unit": 2,
+      "question": "Write NodeJS script: Fire event 'calculate' which calculates total of 5 subjects (out of 25) and displays total. Calculate event fires 'percentage' event which displays percentage on console.",
+      "answer": "Register calculate event that emits percentage event with total as argument.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const events = require('events');\nconst ee = new events.EventEmitter();\nconst marks = [20, 22, 18, 24, 21];\nee.on('calculate', () => {\n  const total = marks.reduce((a,b)=>a+b, 0);\n  console.log('Total Marks:', total);\n  ee.emit('percentage', total);\n});\nee.on('percentage', (total) => {\n  const pct = (total / (marks.length * 25)) * 100;\n  console.log('Percentage:', pct.toFixed(2) + '%');\n});\nee.emit('calculate');"
+    },
+    {
+      "id": 84,
+      "unit": 2,
+      "question": "Write Node.js event-handling script:\na) Create abc.txt and enter data\nb) Append data, print 'Data Appended Successfully'\nc) Read and print on HTTP web server\nd) All async\ne) Print 'All operations performed successfully' at end",
+      "answer": "Use events to chain file operations: write \u2192 append \u2192 read \u2192 HTTP response.",
+      "marks": 4,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const fs=require('fs'),events=require('events'),http=require('http');\nconst ee=new events.EventEmitter();\nlet fileContent='';\nee.on('write',()=>{fs.writeFile('abc.txt','Hello LJU!',(e)=>{if(!e)ee.emit('append');});});\nee.on('append',()=>{fs.appendFile('abc.txt','\\nFSD2 Rocks',(e)=>{if(!e){console.log('Data Appended Successfully');ee.emit('read');}});});\nee.on('read',()=>{fs.readFile('abc.txt','utf-8',(e,d)=>{if(!e){fileContent=d;ee.emit('serve');}});});\nee.on('serve',()=>{http.createServer((req,res)=>{res.end(fileContent);}).listen(3000);console.log('All operations performed successfully');});\nee.emit('write');"
+    },
+    {
+      "id": 85,
+      "unit": 2,
+      "question": "Write NodeJS program: Create test.txt with 'Exam attempt'. Add 3 lines: 'Entry 1: Pass', 'Entry 2: Fail', 'Entry 3: Pass'. Read file, count 'Pass'. If 3 or more occurrences, erase content of test.txt.",
+      "answer": "Write file, append lines, read, count 'Pass' occurrences, conditionally truncate with writeFileSync to empty string.",
+      "marks": 5,
+      "previousYear": true,
+      "type": "programming",
+      "code": "const fs = require('fs');\nfs.writeFileSync('test.txt', 'Exam attempt\\n');\nfs.appendFileSync('test.txt', 'Entry 1: Pass\\n');\nfs.appendFileSync('test.txt', 'Entry 2: Fail\\n');\nfs.appendFileSync('test.txt', 'Entry 3: Pass\\n');\nconst content = fs.readFileSync('test.txt', 'utf-8');\nconst passCount = (content.match(/Pass/g) || []).length;\nconsole.log('Pass count:', passCount);\nif (passCount >= 3) {\n  fs.writeFileSync('test.txt', '');\n  console.log('File cleared.');\n}"
+    },
+    {
+      "id": 86,
+      "unit": 2,
+      "question": "Write Node.js program using events module:\n- Fire 'welcome' \u2192 'Welcome to Node.js'\n- Fire 'time' \u2192 current system time\n- Fire 'bye' \u2192 'Goodbye!'",
+      "answer": "Register 3 events and emit them in sequence.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const events = require('events');\nconst ee = new events.EventEmitter();\nee.on('welcome', () => console.log('Welcome to Node.js'));\nee.on('time', () => console.log(new Date().toLocaleTimeString()));\nee.on('bye', () => console.log('Goodbye!'));\nee.emit('welcome');\nee.emit('time');\nee.emit('bye');"
+    },
+    {
+      "id": 87,
+      "unit": 2,
+      "question": "Write Node.js program using events module: Create emitter, define three events (start, process, end) that print messages, fire all three in order.",
+      "answer": "Register start, process, end events and emit in order.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const events = require('events');\nconst ee = new events.EventEmitter();\nee.on('start', () => console.log('Process Started!'));\nee.on('process', () => console.log('Processing...'));\nee.on('end', () => console.log('Process Ended!'));\nee.emit('start');\nee.emit('process');\nee.emit('end');"
+    },
+    {
+      "id": 88,
+      "unit": 2,
+      "question": "Write script: Two JSON objects division1 and division2 each having 5 integers. Write to XYZ.txt. Create result array: result[i] = division1[i] ^ division2[i]. Append result to XYZ.txt and console.",
+      "answer": "Write both arrays to file, compute powers using Math.pow, append result.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const fs = require('fs');\nconst division1 = { nums: [2,3,4,5,6] };\nconst division2 = { nums: [3,2,2,1,3] };\nfs.writeFileSync('XYZ.txt', JSON.stringify({division1,division2},null,2));\nconst result = division1.nums.map((b,i)=>Math.pow(b,division2.nums[i]));\nconsole.log('Result:', result);\nfs.appendFileSync('XYZ.txt', '\\nResult: ' + JSON.stringify(result));"
+    },
+    {
+      "id": 89,
+      "unit": 3,
+      "question": "Which of the following is used to create a new HTTP server in Node.js?",
+      "answer": "http.createServer()",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "The http.createServer() method creates a web server in Node.js.",
+      "options": [
+        "http.createServer()",
+        "http.createServer",
+        "http.newServer()",
+        "http.newServer"
+      ]
+    },
+    {
+      "id": 90,
+      "unit": 3,
+      "question": "Fill in the blank in res.end() so it would not generate an error when sending object data:\nconst obj = { name: \"Demo\", age: 33 };\nh.createServer((req,res)=>{ res.end(_______); }).listen(3000);",
+      "answer": "All of the above \u2014 JSON.stringify(obj), obj.toString(), or \"\"+obj",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "res.end() accepts string or buffer. JSON.stringify(obj), obj.toString(), and ''+obj all convert the object to string form.",
+      "options": [
+        "JSON.stringify(obj)",
+        "obj.toString()",
+        "\"\"+obj",
+        "All of the above"
+      ]
+    },
+    {
+      "id": 91,
+      "unit": 3,
+      "question": "HTTP module falls under which type of module?",
+      "answer": "Core",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "The http module is built into Node.js \u2014 it is a core module. No installation needed.",
+      "options": [
+        "Core",
+        "Local",
+        "Global",
+        "Third party"
+      ]
+    },
+    {
+      "id": 92,
+      "unit": 3,
+      "question": "What will be output?\nvar adr1='http://localhost:8080/default.html?year=2025&month=feb';\nvar q1=u.parse(adr1,true);\nvar qdata=q1.query;\nps.writeFile('fsd2.txt',qdata,(err)=>{ console.log('completed'); });",
+      "answer": "It will generate an error as data must be type of string",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "fs.writeFile() requires data to be a string or buffer. qdata is an object (since parse is true), so it throws a TypeError.",
+      "options": [
+        "fsd2.txt created, 'completed' printed",
+        "fsd2.txt created, no console msg",
+        "fsd2.txt not created, 'completed' printed",
+        "Error: data must be type of string"
+      ]
+    },
+    {
+      "id": 93,
+      "unit": 3,
+      "question": "Which NodeJS module splits up a web address into readable parts?",
+      "answer": "url module",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "The url module helps break a URL into pathname, query, host, search, etc.",
+      "options": [
+        "Path module",
+        "url module",
+        "OS module",
+        "HTTP module"
+      ]
+    },
+    {
+      "id": 94,
+      "unit": 3,
+      "question": "Identify the output:\nres.writeHead(200, {'Content-Type': 'text/plain'});\nres.write('<b>Hello World!</b>');\nres.end();",
+      "answer": "<b>Hello World!</b>",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Content-Type is text/plain, so HTML tags are not rendered \u2014 they appear as literal text in the browser.",
+      "options": [
+        "Hello World! (bold)",
+        "<b>Hello World!</b>",
+        "<B>Hello World!</B>",
+        "Hello World!"
+      ]
+    },
+    {
+      "id": 95,
+      "unit": 3,
+      "question": "Identify output:\nvar q=u.parse(\"http://localhost:8080/default.htm?year=2017&month=february\",true);\nconsole.log(q.pathname);",
+      "answer": "/default.htm",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "pathname returns only the path part of the URL, excluding protocol, host, and query string.",
+      "options": [
+        "http://localhost:8080/default.htm",
+        "/default.htm",
+        "/default.htm?year=2017&month=february",
+        "undefined"
+      ]
+    },
+    {
+      "id": 96,
+      "unit": 3,
+      "question": "What will be the exact output:\nvar q1=u.parse(\"http://localhost:8080/sdg.htm?year=2023&month=december\",true);\nconsole.log(q1.search);",
+      "answer": "?year=2023&month=december",
+      "marks": 1,
+      "previousYear": true,
+      "explanation": "search returns the query string portion starting with a question mark.",
+      "options": [
+        "/sdg.htm?year=2023&month=december",
+        "year=2023&month=december",
+        "?year=2023&month=december",
+        "{ year:'2023', month:'december' }"
+      ]
+    },
+    {
+      "id": 97,
+      "unit": 3,
+      "question": "Identify output:\nvar q=u.parse(\"http://localhost:8080/xyz.html?name=karan&age=21\",false);\nquery=q.query;\nconsole.log(query.name);",
+      "answer": "undefined",
+      "marks": 1,
+      "previousYear": true,
+      "explanation": "When parse is called with false, query is returned as a string, not an object. So query.name is undefined.",
+      "options": [
+        "karan",
+        "null",
+        "undefined",
+        "false"
+      ]
+    },
+    {
+      "id": 98,
+      "unit": 3,
+      "question": "Which method of the url module parses a URL string without parsing the query string?",
+      "answer": "url.parse(url, false)",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Passing false means the query string stays as plain text instead of being converted into an object.",
+      "options": [
+        "url.parse(url, false)",
+        "url.parse(url, true)",
+        "url.format(url)",
+        "url.resolve(base, relative)"
+      ]
+    },
+    {
+      "id": 99,
+      "unit": 3,
+      "question": "Which object provides details about the client request?",
+      "answer": "request",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "The request object (req) contains details like URL, method, and headers of the incoming client request.",
+      "options": [
+        "response",
+        "request",
+        "server",
+        "client"
+      ]
+    },
+    {
+      "id": 100,
+      "unit": 3,
+      "question": "What is basic routing in Node.js?",
+      "answer": "Handling different URLs with conditions",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "Basic routing means checking req.url and sending different responses for different routes.",
+      "options": [
+        "Connecting database",
+        "Handling different URLs with conditions",
+        "Creating CSS files",
+        "Reading files"
+      ]
+    },
+    {
+      "id": 101,
+      "unit": 3,
+      "question": "Which property of the request object is commonly used for basic routing in a Node.js HTTP server?",
+      "answer": "req.url",
+      "marks": 0.5,
+      "previousYear": false,
+      "explanation": "req.url tells which route the user requested, like /, /about, /contact.",
+      "options": [
+        "req.method",
+        "req.headers",
+        "req.url",
+        "req.body"
+      ]
+    },
+    {
+      "id": 102,
+      "unit": 3,
+      "question": "Which conditional structure is commonly used to implement basic routing in a Node.js HTTP server?",
+      "answer": "if...else statement",
+      "marks": 1,
+      "previousYear": false,
+      "explanation": "Basic routing is usually done by checking req.url using if...else conditions.",
+      "options": [
+        "if...else statement",
+        "for loop",
+        "try...catch block",
+        "setInterval()"
+      ]
+    },
+    {
+      "id": 103,
+      "unit": 3,
+      "question": "Write a Node.js program to create an HTTP server on port 3000 displaying different messages for / and /about routes. Explain how basic routing works.",
+      "answer": "createServer, check req.url, if '/' send welcome, if '/about' send about message, else 404.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const http = require('http');\nhttp.createServer((req, res) => {\n  res.writeHead(200, {'Content-Type': 'text/plain'});\n  if (req.url === '/') {\n    res.end('Welcome to Home Page!');\n  } else if (req.url === '/about') {\n    res.end('Welcome to About Page!');\n  } else {\n    res.writeHead(404);\n    res.end('Page Not Found');\n  }\n}).listen(3000, () => console.log('Server on port 3000'));"
+    },
+    {
+      "id": 104,
+      "unit": 3,
+      "question": "Develop a Node.js app that parses query parameters from a URL using the url module and displays them in the browser. Demonstrate url.parse() with query parsing enabled.",
+      "answer": "createServer, parse req.url with url.parse(url, true), access q.query object and display in HTML.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const http = require('http');\nconst url = require('url');\nhttp.createServer((req, res) => {\n  const q = url.parse(req.url, true);\n  const params = q.query;\n  res.writeHead(200, {'Content-Type': 'text/html'});\n  let output = '<h1>Query Parameters</h1><ul>';\n  for (let key in params) output += `<li>${key}: ${params[key]}</li>`;\n  output += '</ul>';\n  res.end(output);\n}).listen(3000);"
+    },
+    {
+      "id": 105,
+      "unit": 3,
+      "question": "Explain how request and response objects work in HTTP module. Write code demonstrating res.write() and res.end().",
+      "answer": "req (IncomingMessage) carries client data: url, method, headers. res (ServerResponse) sends back data. res.write() sends partial data; res.end() finishes the response.",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const http = require('http');\nhttp.createServer((req, res) => {\n  res.writeHead(200, {'Content-Type': 'text/plain'});\n  res.write('Hello ');\n  res.write('World!');\n  res.end('\\nResponse complete.');\n}).listen(3000);"
+    },
+    {
+      "id": 106,
+      "unit": 3,
+      "question": "Create a Node.js server that sends a JSON response when user visits /api. Set correct headers and explain importance of JSON in web applications.",
+      "answer": "Set Content-Type to application/json, use JSON.stringify() in res.end().",
+      "marks": 3,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const http = require('http');\nhttp.createServer((req, res) => {\n  if (req.url === '/api') {\n    res.writeHead(200, {'Content-Type': 'application/json'});\n    const data = { status: 'ok', message: 'Welcome to API' };\n    res.end(JSON.stringify(data));\n  } else {\n    res.writeHead(404);\n    res.end('Page not found');\n  }\n}).listen(3000);"
+    },
+    {
+      "id": 107,
+      "unit": 3,
+      "question": "Write a Node.js script to print query string of URL on console as well as on file using ES6.",
+      "answer": "Parse URL with url module, get search/query string, write to file and console.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const url = require('url');\nconst fs = require('fs');\nconst addr = 'http://localhost:3000/page?name=Dixit&course=FSD2';\nconst q = url.parse(addr, true);\nconst queryStr = q.search;\nconsole.log('Query String:', queryStr);\nfs.writeFileSync('query.txt', queryStr);\nconsole.log('Written to query.txt');"
+    },
+    {
+      "id": 108,
+      "unit": 3,
+      "question": "Write a Node.js script to load a simple.html file on nodejs web server and print its contents as HTML content.",
+      "answer": "Read simple.html with fs, set Content-Type to text/html, res.end with file content.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const http = require('http');\nconst fs = require('fs');\nhttp.createServer((req, res) => {\n  fs.readFile('simple.html', (err, data) => {\n    if (err) {\n      res.writeHead(404);\n      res.end('File not found');\n    } else {\n      res.writeHead(200, {'Content-Type': 'text/html'});\n      res.end(data);\n    }\n  });\n}).listen(3000, () => console.log('Server on port 3000'));"
+    },
+    {
+      "id": 109,
+      "unit": 3,
+      "question": "Explain URL module with appropriate example.",
+      "answer": "The url module parses URLs into components: protocol, host, pathname, search, query, hash. url.parse(str, true) parses query as object. url.format() builds URL from object.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const url = require('url');\nconst addr = 'http://localhost:8080/page.html?name=LJU&year=2026#top';\nconst q = url.parse(addr, true);\nconsole.log('Protocol:', q.protocol);\nconsole.log('Host:', q.host);\nconsole.log('Pathname:', q.pathname);\nconsole.log('Search:', q.search);\nconsole.log('Query:', q.query);\nconsole.log('Hash:', q.hash);\nconsole.log('Name param:', q.query.name);"
+    },
+    {
+      "id": 110,
+      "unit": 3,
+      "question": "What do you mean by QueryString?",
+      "answer": "A query string is the part of a URL that comes after the '?' character and contains key=value pairs separated by '&'. It is used to send data from the client to the server through the URL. Example: ?name=Raj&age=21. In Node.js, the url module's parse() method with true as second argument extracts the query string into a JavaScript object for easy property access.",
+      "marks": 2,
+      "previousYear": false,
+      "explanation": "Query string = the text after '?' in a URL. It's how you pass data through the URL without a form body."
+    },
+    {
+      "id": 111,
+      "unit": 3,
+      "question": "How is JSON processing done in Node.js? Explain with suitable example.",
+      "answer": "JSON processing in Node.js: JSON.stringify() converts object to JSON string; JSON.parse() converts JSON string back to object. Used for API responses, file storage, and inter-process data transfer.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const jsonStr = '{\"name\":\"LJU\",\"year\":2026}';\nconst obj = JSON.parse(jsonStr);\nconsole.log(obj.name); // LJU\n\nconst data = { course: 'FSD2', semester: 4 };\nconst str = JSON.stringify(data);\nconsole.log(str);\n\nconst http = require('http');\nhttp.createServer((req, res) => {\n  res.writeHead(200, {'Content-Type':'application/json'});\n  res.end(JSON.stringify({ status: 'ok', message: 'Hello' }));\n}).listen(3000);"
+    },
+    {
+      "id": 112,
+      "unit": 3,
+      "question": "Write Node.js script to fetch values from URL 'https://www.google.com/exam.txt?c1=Hello&c2=FSD2+T1+Test&c3=Welcome+to+LJU#AllTheBest':\n1) Write to file (name from URL) with specific format\n2) Read and send to '/' in H1 red tag\n3) Other pages show 'Page not found'",
+      "answer": "Parse URL for filename and query params, write file, serve with HTTP, handle routes.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const http=require('http'),url=require('url'),fs=require('fs');\nconst addr='https://www.google.com/exam.txt?c1=Hello&c2=FSD2+T1+Test&c3=Welcome+to+LJU#AllTheBest';\nconst q=url.parse(addr,true);\nconst fname=q.pathname.split('/').pop();\nconst {c1,c2,c3}=q.query;\nconst content=`${c1}!\\n${c3} ${c2}\\n${q.hash}`;\nfs.writeFileSync(fname,content);\nhttp.createServer((req,res)=>{\n  if(req.url==='/'){\n    const d=fs.readFileSync(fname,'utf-8');\n    res.writeHead(200,{'Content-Type':'text/html'});\n    res.end('<h1 style=\"color:red\">'+d.replace(/\\n/g,'<br>')+'</h1>');\n  } else {\n    res.writeHead(200,{'Content-Type':'text/plain'});\n    res.end('Page not found');\n  }\n}).listen(3000);"
+    },
+    {
+      "id": 113,
+      "unit": 3,
+      "question": "Create HTTP server:\n- Home / \u2192 'Welcome to Log in page' blue, 32px\n- /login \u2192 HTML form with Username, Password, Submit, Reset\n- /gallery \u2192 image hello.jpg\n- Other \u2192 'Page Not found'",
+      "answer": "Use if-else routing on req.url for /, /login, /gallery. Serve HTML strings and image file.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const http=require('http'),fs=require('fs');\nhttp.createServer((req,res)=>{\n  if(req.url==='/'){\n    res.writeHead(200,{'Content-Type':'text/html'});\n    res.end('<p style=\"color:blue;font-size:32px\">Welcome to Log in page</p>');\n  } else if(req.url==='/login'){\n    res.writeHead(200,{'Content-Type':'text/html'});\n    res.end('<form>Username:<br><input type=\"text\"><br>Password:<br><input type=\"password\"><br><input type=\"submit\" value=\"Submit\"><input type=\"reset\" value=\"Reset\"></form>');\n  } else if(req.url==='/gallery'){\n    fs.readFile('hello.jpg',(err,data)=>{\n      res.writeHead(200,{'Content-Type':'image/jpeg'});\n      res.end(data);\n    });\n  } else {\n    res.writeHead(404,{'Content-Type':'text/plain'});\n    res.end('Page Not found');\n  }\n}).listen(3000);"
+    },
+    {
+      "id": 114,
+      "unit": 3,
+      "question": "Write Node.js script:\n- Home / \u2192 'Welcome Admin'\n- /second \u2192 'This is second page' in italic\n- Other \u2192 'Page not found'",
+      "answer": "Route /, /second, else. Use HTML tags for styling.",
+      "marks": 5,
+      "previousYear": true,
+      "type": "programming",
+      "code": "const http = require('http');\nhttp.createServer((req, res) => {\n  res.writeHead(200, {'Content-Type': 'text/html'});\n  if (req.url === '/') {\n    res.end('<h1>Welcome Admin</h1>');\n  } else if (req.url === '/second') {\n    res.end('<i>This is second page</i>');\n  } else {\n    res.end('Page not found');\n  }\n}).listen(3000);"
+    },
+    {
+      "id": 115,
+      "unit": 3,
+      "question": "Write Node.js script:\n- Home / \u2192 'Welcome to Home Page' with links to About Us and Contact Us\n- /about \u2192 'Welcome to LJ University' bold blue\n- /contact \u2192 'Email:abc@ljinstitutes.edu.in' italic red\n- Other \u2192 'Page not found' plaintext",
+      "answer": "Route /, /about, /contact, else. Apply inline HTML styles.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const http = require('http');\nhttp.createServer((req, res) => {\n  if (req.url === '/') {\n    res.writeHead(200, {'Content-Type': 'text/html'});\n    res.end('<h1>Welcome to Home Page</h1><a href=\"/about\">About Us</a> | <a href=\"/contact\">Contact Us</a>');\n  } else if (req.url === '/about') {\n    res.writeHead(200, {'Content-Type': 'text/html'});\n    res.end('<b style=\"color:blue\">Welcome to LJ University</b>');\n  } else if (req.url === '/contact') {\n    res.writeHead(200, {'Content-Type': 'text/html'});\n    res.end('<i style=\"color:red\">Email:abc@ljinstitutes.edu.in</i>');\n  } else {\n    res.writeHead(200, {'Content-Type': 'text/plain'});\n    res.end('Page not found');\n  }\n}).listen(3000);"
+    },
+    {
+      "id": 116,
+      "unit": 3,
+      "question": "Write Node.js program: HTTP server with /api route returning JSON: name='Rahul', course='NodeJS', status='Enrolled'. Set correct headers. Show '404 \u2013 Page Not Found' for other routes.",
+      "answer": "Set application/json header, JSON.stringify the object, handle else as 404.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const http = require('http');\nhttp.createServer((req, res) => {\n  if (req.url === '/api') {\n    res.writeHead(200, {'Content-Type': 'application/json'});\n    const data = { name: 'Rahul', course: 'NodeJS', status: 'Enrolled' };\n    res.end(JSON.stringify(data));\n  } else {\n    res.writeHead(404, {'Content-Type': 'text/plain'});\n    res.end('404 - Page Not Found');\n  }\n}).listen(3000);"
+    },
+    {
+      "id": 117,
+      "unit": 3,
+      "question": "Write Node.js program using URL module to parse 'http://localhost:3000/?name=yen&course=NodeJS'. Extract name and course, display in browser. Explain url.parse() usage.",
+      "answer": "createServer, parse req.url with url.parse(req.url,true), access q.query.name and q.query.course.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const http = require('http');\nconst url = require('url');\nhttp.createServer((req, res) => {\n  const q = url.parse(req.url, true);\n  const name = q.query.name || 'N/A';\n  const course = q.query.course || 'N/A';\n  res.writeHead(200, {'Content-Type': 'text/html'});\n  res.end(`<h2>Name: ${name}</h2><h2>Course: ${course}</h2>`);\n}).listen(3000, () => console.log('Server on 3000'));"
+    },
+    {
+      "id": 118,
+      "unit": 3,
+      "question": "Write Node.js script to extract values from 'https://abc.com/data.txt?m1=Congrats&m2=Node+Test&m3=Best#Done'. Fetch filename, create file, write: Congrats!\\nNode Test\\n#Done.",
+      "answer": "Parse URL for filename, query params, hash. Write formatted content to file.",
+      "marks": 5,
+      "previousYear": false,
+      "type": "programming",
+      "code": "const url = require('url');\nconst fs = require('fs');\nconst addr = 'https://abc.com/data.txt?m1=Congrats&m2=Node+Test&m3=Best#Done';\nconst q = url.parse(addr, true);\nconst fname = q.pathname.split('/').pop();\nconst {m1, m2, m3} = q.query;\nconst content = `${m1}!\\n${m2}\\n${q.hash}`;\nfs.writeFileSync(fname, content);\nconsole.log('File created:', fname);\nconsole.log(fs.readFileSync(fname, 'utf-8'));"
+    }
+  ]
+}
